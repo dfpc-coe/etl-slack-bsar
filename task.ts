@@ -201,7 +201,7 @@ export default class Task extends ETL {
 
             interact().catch((err: unknown) => {
                 console.error('not ok - Slack interaction failed:', err);
-                res.status(500).json({ status: 500, message: err instanceof Error ? err.message : String(err) });
+                res.status(500).json({ status: 500, message: 'Internal Error' });
             });
         });
     };
